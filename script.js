@@ -1,0 +1,1 @@
+document.getElementById('driverForm').addEventListener('submit',function(e){e.preventDefault();const s=document.getElementById('successMessage');s.hidden=false;s.scrollIntoView({behavior:'smooth',block:'center'});});
